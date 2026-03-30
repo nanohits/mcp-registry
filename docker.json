@@ -1,0 +1,13 @@
+{
+  "id": "docker",
+  "name": "Docker",
+  "description": "Manage Docker containers, images, volumes, and networks from your AI assistant.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "mcp-server-docker"],
+  "runtime": "node",
+  "required_env": [],
+  "env": {},
+  "tags": ["community", "cloud", "containers", "devops"],
+  "schema_version": "1.0"
+}

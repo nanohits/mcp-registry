@@ -1,0 +1,14 @@
+{
+  "id": "jira",
+  "name": "Jira",
+  "description": "Create, update, and query Jira issues, sprints, and projects for agile project management.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "mcp-server-jira-cloud"],
+  "runtime": "node",
+  "required_env": ["JIRA_API_TOKEN"],
+  "env": {},
+  "key_url": "https://id.atlassian.com/manage-profile/security/api-tokens",
+  "tags": ["community", "productivity", "project-management"],
+  "schema_version": "1.0"
+}

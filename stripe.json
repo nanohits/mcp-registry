@@ -1,0 +1,14 @@
+{
+  "id": "stripe",
+  "name": "Stripe",
+  "description": "Manage Stripe payments, customers, subscriptions, and invoices via the Stripe API.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "mcp-server-stripe"],
+  "runtime": "node",
+  "required_env": ["STRIPE_SECRET_KEY"],
+  "env": {},
+  "key_url": "https://dashboard.stripe.com/apikeys",
+  "tags": ["community", "payments", "finance"],
+  "schema_version": "1.0"
+}

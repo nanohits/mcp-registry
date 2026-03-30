@@ -1,0 +1,14 @@
+{
+  "id": "notion",
+  "name": "Notion",
+  "description": "Read and write Notion pages, databases, and blocks. Search and organize your workspace.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "@notionhq/notion-mcp-server"],
+  "runtime": "node",
+  "required_env": ["NOTION_API_TOKEN"],
+  "env": {},
+  "key_url": "https://www.notion.so/my-integrations",
+  "tags": ["community", "productivity", "notes"],
+  "schema_version": "1.0"
+}

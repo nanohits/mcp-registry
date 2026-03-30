@@ -1,0 +1,13 @@
+{
+  "id": "email",
+  "name": "Email",
+  "description": "Send emails via SMTP — compose, send, and manage outgoing email messages.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "mcp-server-email"],
+  "runtime": "node",
+  "required_env": ["SMTP_HOST", "SMTP_USER", "SMTP_PASS"],
+  "env": {},
+  "tags": ["community", "communication", "email"],
+  "schema_version": "1.0"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "telegram",
+  "name": "Telegram",
+  "description": "Send and receive Telegram messages, manage bots, and interact with Telegram chats.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "mcp-server-telegram"],
+  "runtime": "node",
+  "required_env": ["TELEGRAM_BOT_TOKEN"],
+  "env": {},
+  "key_url": "https://t.me/botfather",
+  "tags": ["community", "communication", "messaging"],
+  "schema_version": "1.0"
+}

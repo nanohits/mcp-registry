@@ -1,0 +1,13 @@
+{
+  "id": "memory",
+  "name": "Memory",
+  "description": "Knowledge graph persistent memory — lets the AI remember and reason across conversations.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "@modelcontextprotocol/server-memory"],
+  "runtime": "node",
+  "required_env": [],
+  "env": {},
+  "tags": ["official", "memory", "knowledge-graph"],
+  "schema_version": "1.0"
+}

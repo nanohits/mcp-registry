@@ -1,0 +1,14 @@
+{
+  "id": "sentry",
+  "name": "Sentry",
+  "description": "Monitor errors and performance issues — view events, issues, and release metrics in Sentry.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "@sentry/mcp-server"],
+  "runtime": "node",
+  "required_env": ["SENTRY_AUTH_TOKEN"],
+  "env": {},
+  "key_url": "https://sentry.io/settings/auth-tokens/",
+  "tags": ["community", "monitoring", "devops"],
+  "schema_version": "1.0"
+}

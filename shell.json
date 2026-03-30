@@ -1,0 +1,13 @@
+{
+  "id": "shell",
+  "name": "Shell",
+  "description": "Execute shell commands and scripts — run terminal commands from your AI assistant.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "@wonderwhy-er/desktop-commander"],
+  "runtime": "node",
+  "required_env": [],
+  "env": {},
+  "tags": ["community", "utilities", "shell"],
+  "schema_version": "1.0"
+}

@@ -1,0 +1,503 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-03-30T00:00:00Z",
+  "servers": [
+    {
+      "id": "airtable",
+      "name": "Airtable",
+      "description": "Read, create, update, and delete Airtable records and manage your database-spreadsheet.",
+      "tags": [
+        "community",
+        "data",
+        "spreadsheet"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "aws",
+      "name": "AWS",
+      "description": "Interact with AWS services \u2014 S3, EC2, Lambda, IAM, and more via AWS SDK.",
+      "tags": [
+        "community",
+        "cloud",
+        "aws"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "brave-search",
+      "name": "Brave Search",
+      "description": "Search the web using Brave Search API for privacy-focused, real-time web results.",
+      "tags": [
+        "community",
+        "search",
+        "web"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "discord",
+      "name": "Discord",
+      "description": "Read messages, send replies, manage Discord servers, channels, and members.",
+      "tags": [
+        "community",
+        "communication",
+        "messaging"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "docker",
+      "name": "Docker",
+      "description": "Manage Docker containers, images, volumes, and networks from your AI assistant.",
+      "tags": [
+        "community",
+        "cloud",
+        "containers",
+        "devops"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "elasticsearch",
+      "name": "Elasticsearch",
+      "description": "Search, index, and analyze data in Elasticsearch clusters via REST API.",
+      "tags": [
+        "community",
+        "database",
+        "search",
+        "analytics"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "email",
+      "name": "Email",
+      "description": "Send emails via SMTP \u2014 compose, send, and manage outgoing email messages.",
+      "tags": [
+        "community",
+        "communication",
+        "email"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "everything",
+      "name": "Everything",
+      "description": "Reference and test MCP server implementing all protocol features for development testing.",
+      "tags": [
+        "official",
+        "testing",
+        "reference"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "fetch",
+      "name": "Fetch",
+      "description": "Fetch web pages and convert them to readable Markdown content for the AI.",
+      "tags": [
+        "official",
+        "web",
+        "fetch"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "figma",
+      "name": "Figma",
+      "description": "Inspect Figma designs, components, and styles \u2014 extract design tokens and assets.",
+      "tags": [
+        "community",
+        "design",
+        "ui"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "filesystem",
+      "name": "Filesystem",
+      "description": "Read, write, and manage files and directories on the local filesystem.",
+      "tags": [
+        "filesystem",
+        "files",
+        "official"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "description": "Git repository operations: read, write, commit, branch, diff, and inspect repositories.",
+      "tags": [
+        "official",
+        "git",
+        "version-control"
+      ],
+      "runtime": "python"
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "description": "Manage GitHub repositories, pull requests, issues, branches, and code reviews.",
+      "tags": [
+        "community",
+        "development",
+        "git",
+        "version-control"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab",
+      "description": "Access GitLab projects, merge requests, pipelines, and issues via the GitLab API.",
+      "tags": [
+        "community",
+        "development",
+        "git",
+        "version-control"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "google-calendar",
+      "name": "Google Calendar",
+      "description": "Manage Google Calendar events \u2014 create, update, list, and delete events and meetings.",
+      "tags": [
+        "community",
+        "productivity",
+        "calendar"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "google-drive",
+      "name": "Google Drive",
+      "description": "Browse, read, upload, and manage files and folders in Google Drive.",
+      "tags": [
+        "community",
+        "storage",
+        "productivity"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "google-maps",
+      "name": "Google Maps",
+      "description": "Search places, get directions, geocode addresses, and explore Maps data via Google Maps API.",
+      "tags": [
+        "community",
+        "maps",
+        "location",
+        "search"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "huggingface",
+      "name": "HuggingFace",
+      "description": "Browse and use HuggingFace Hub models, datasets, and spaces via the Inference API.",
+      "tags": [
+        "community",
+        "ai",
+        "ml",
+        "models"
+      ],
+      "runtime": "python"
+    },
+    {
+      "id": "jira",
+      "name": "Jira",
+      "description": "Create, update, and query Jira issues, sprints, and projects for agile project management.",
+      "tags": [
+        "community",
+        "productivity",
+        "project-management"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "kubernetes",
+      "name": "Kubernetes",
+      "description": "Manage Kubernetes clusters \u2014 list pods, apply manifests, scale deployments, and inspect resources.",
+      "tags": [
+        "community",
+        "cloud",
+        "kubernetes",
+        "devops"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "linear",
+      "name": "Linear",
+      "description": "Manage Linear issues, cycles, and projects \u2014 create, update, and track engineering work.",
+      "tags": [
+        "community",
+        "productivity",
+        "project-management"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "memory",
+      "name": "Memory",
+      "description": "Knowledge graph persistent memory \u2014 lets the AI remember and reason across conversations.",
+      "tags": [
+        "official",
+        "memory",
+        "knowledge-graph"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "mongodb",
+      "name": "MongoDB",
+      "description": "Query and manage MongoDB collections \u2014 find, insert, update, and aggregate documents.",
+      "tags": [
+        "community",
+        "database",
+        "nosql",
+        "mongodb"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "mysql",
+      "name": "MySQL",
+      "description": "Connect to MySQL databases \u2014 execute queries, explore tables, and manage records.",
+      "tags": [
+        "community",
+        "database",
+        "sql",
+        "mysql"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "notion",
+      "name": "Notion",
+      "description": "Read and write Notion pages, databases, and blocks. Search and organize your workspace.",
+      "tags": [
+        "community",
+        "productivity",
+        "notes"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "npm",
+      "name": "NPM",
+      "description": "Search and inspect NPM packages \u2014 lookup versions, dependencies, and package metadata.",
+      "tags": [
+        "community",
+        "development",
+        "packages"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "description": "Access OpenAI APIs \u2014 completions, embeddings, image generation, and fine-tuning.",
+      "tags": [
+        "community",
+        "ai",
+        "ml"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "pdf",
+      "name": "PDF",
+      "description": "Read, parse, and extract text and metadata from PDF files and documents.",
+      "tags": [
+        "community",
+        "utilities",
+        "documents"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "playwright",
+      "name": "Playwright",
+      "description": "Automate browsers with Playwright \u2014 navigate, click, fill forms, and extract web data.",
+      "tags": [
+        "community",
+        "browser",
+        "automation",
+        "testing"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "postgresql",
+      "name": "PostgreSQL",
+      "description": "Connect to PostgreSQL databases \u2014 run queries, inspect schemas, and manage data.",
+      "tags": [
+        "community",
+        "database",
+        "sql",
+        "postgres"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "redis",
+      "name": "Redis",
+      "description": "Interact with Redis \u2014 get/set keys, pub/sub messaging, and manage cache data.",
+      "tags": [
+        "community",
+        "database",
+        "cache",
+        "redis"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "screenshot",
+      "name": "Screenshot",
+      "description": "Capture screenshots of web pages or desktop windows for visual inspection and analysis.",
+      "tags": [
+        "community",
+        "utilities",
+        "browser"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "sentry",
+      "name": "Sentry",
+      "description": "Monitor errors and performance issues \u2014 view events, issues, and release metrics in Sentry.",
+      "tags": [
+        "community",
+        "monitoring",
+        "devops"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "sequential-thinking",
+      "name": "Sequential Thinking",
+      "description": "Enables structured problem-solving through dynamic, sequential thought sequences.",
+      "tags": [
+        "official",
+        "reasoning",
+        "thinking"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "shell",
+      "name": "Shell",
+      "description": "Execute shell commands and scripts \u2014 run terminal commands from your AI assistant.",
+      "tags": [
+        "community",
+        "utilities",
+        "shell"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "slack",
+      "name": "Slack",
+      "description": "Send messages, manage channels, read conversations, and interact with Slack workspaces.",
+      "tags": [
+        "community",
+        "communication",
+        "messaging"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "sqlite",
+      "name": "SQLite",
+      "description": "Query, inspect, and manage SQLite databases \u2014 run SQL, explore schemas, and more.",
+      "tags": [
+        "community",
+        "database",
+        "sql"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "stripe",
+      "name": "Stripe",
+      "description": "Manage Stripe payments, customers, subscriptions, and invoices via the Stripe API.",
+      "tags": [
+        "community",
+        "payments",
+        "finance"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "supabase",
+      "name": "Supabase",
+      "description": "Interact with Supabase \u2014 query tables, manage auth, storage, and realtime data.",
+      "tags": [
+        "community",
+        "database",
+        "backend"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "telegram",
+      "name": "Telegram",
+      "description": "Send and receive Telegram messages, manage bots, and interact with Telegram chats.",
+      "tags": [
+        "community",
+        "communication",
+        "messaging"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "time",
+      "name": "Time",
+      "description": "Time and timezone utilities \u2014 get current time, convert timezones, and format dates.",
+      "tags": [
+        "official",
+        "time",
+        "utilities"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "todoist",
+      "name": "Todoist",
+      "description": "Create and manage Todoist tasks, projects, and labels to organize your to-do list.",
+      "tags": [
+        "community",
+        "productivity",
+        "tasks"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel",
+      "description": "Deploy and manage Vercel projects, domains, and deployments from your AI assistant.",
+      "tags": [
+        "community",
+        "cloud",
+        "deployment",
+        "devops"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "weather",
+      "name": "Weather",
+      "description": "Get current weather and forecasts worldwide using Open-Meteo \u2014 no API key required.",
+      "tags": [
+        "community",
+        "weather",
+        "utilities"
+      ],
+      "runtime": "node"
+    }
+  ]
+}

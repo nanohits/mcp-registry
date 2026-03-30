@@ -1,0 +1,14 @@
+{
+  "id": "supabase",
+  "name": "Supabase",
+  "description": "Interact with Supabase — query tables, manage auth, storage, and realtime data.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "@supabase/mcp-server-supabase"],
+  "runtime": "node",
+  "required_env": ["SUPABASE_URL", "SUPABASE_ANON_KEY"],
+  "env": {},
+  "key_url": "https://supabase.com/dashboard/account/tokens",
+  "tags": ["community", "database", "backend"],
+  "schema_version": "1.0"
+}

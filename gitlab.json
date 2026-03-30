@@ -1,0 +1,14 @@
+{
+  "id": "gitlab",
+  "name": "GitLab",
+  "description": "Access GitLab projects, merge requests, pipelines, and issues via the GitLab API.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "@modelcontextprotocol/server-gitlab"],
+  "runtime": "node",
+  "required_env": ["GITLAB_TOKEN"],
+  "env": {},
+  "key_url": "https://gitlab.com/-/profile/personal_access_tokens",
+  "tags": ["community", "development", "git", "version-control"],
+  "schema_version": "1.0"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "git",
+  "name": "Git",
+  "description": "Git repository operations: read, write, commit, branch, diff, and inspect repositories.",
+  "transport": "stdio",
+  "command": "uvx",
+  "args": ["mcp-server-git"],
+  "runtime": "python",
+  "required_env": [],
+  "env": {},
+  "tags": ["official", "git", "version-control"],
+  "schema_version": "1.0"
+}

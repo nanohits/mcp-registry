@@ -1,0 +1,14 @@
+{
+  "id": "brave-search",
+  "name": "Brave Search",
+  "description": "Search the web using Brave Search API for privacy-focused, real-time web results.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "mcp-server-brave-search"],
+  "runtime": "node",
+  "required_env": ["BRAVE_API_KEY"],
+  "env": {},
+  "key_url": "https://brave.com/search/api/",
+  "tags": ["community", "search", "web"],
+  "schema_version": "1.0"
+}

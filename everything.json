@@ -1,0 +1,13 @@
+{
+  "id": "everything",
+  "name": "Everything",
+  "description": "Reference and test MCP server implementing all protocol features for development testing.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "@modelcontextprotocol/server-everything"],
+  "runtime": "node",
+  "required_env": [],
+  "env": {},
+  "tags": ["official", "testing", "reference"],
+  "schema_version": "1.0"
+}

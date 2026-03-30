@@ -1,0 +1,13 @@
+{
+  "id": "mysql",
+  "name": "MySQL",
+  "description": "Connect to MySQL databases — execute queries, explore tables, and manage records.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "mcp-server-mysql"],
+  "runtime": "node",
+  "required_env": ["MYSQL_CONNECTION_STRING"],
+  "env": {},
+  "tags": ["community", "database", "sql", "mysql"],
+  "schema_version": "1.0"
+}

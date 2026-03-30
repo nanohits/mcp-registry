@@ -1,0 +1,13 @@
+{
+  "id": "redis",
+  "name": "Redis",
+  "description": "Interact with Redis — get/set keys, pub/sub messaging, and manage cache data.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "redis-mcp"],
+  "runtime": "node",
+  "required_env": ["REDIS_URL"],
+  "env": {},
+  "tags": ["community", "database", "cache", "redis"],
+  "schema_version": "1.0"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "screenshot",
+  "name": "Screenshot",
+  "description": "Capture screenshots of web pages or desktop windows for visual inspection and analysis.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "@playwright/mcp"],
+  "runtime": "node",
+  "required_env": [],
+  "env": {},
+  "tags": ["community", "utilities", "browser"],
+  "schema_version": "1.0"
+}

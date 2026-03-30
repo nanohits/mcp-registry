@@ -1,0 +1,13 @@
+{
+  "id": "fetch",
+  "name": "Fetch",
+  "description": "Fetch web pages and convert them to readable Markdown content for the AI.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "mcp-fetch"],
+  "runtime": "node",
+  "required_env": [],
+  "env": {},
+  "tags": ["official", "web", "fetch"],
+  "schema_version": "1.0"
+}

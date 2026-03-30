@@ -1,0 +1,14 @@
+{
+  "id": "google-maps",
+  "name": "Google Maps",
+  "description": "Search places, get directions, geocode addresses, and explore Maps data via Google Maps API.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "@modelcontextprotocol/server-google-maps"],
+  "runtime": "node",
+  "required_env": ["GOOGLE_MAPS_API_KEY"],
+  "env": {},
+  "key_url": "https://console.cloud.google.com/apis/credentials",
+  "tags": ["community", "maps", "location", "search"],
+  "schema_version": "1.0"
+}

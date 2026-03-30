@@ -1,0 +1,14 @@
+{
+  "id": "github",
+  "name": "GitHub",
+  "description": "Manage GitHub repositories, pull requests, issues, branches, and code reviews.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "@modelcontextprotocol/server-github"],
+  "runtime": "node",
+  "required_env": ["GITHUB_PERSONAL_ACCESS_TOKEN"],
+  "env": {},
+  "key_url": "https://github.com/settings/tokens",
+  "tags": ["community", "development", "git", "version-control"],
+  "schema_version": "1.0"
+}

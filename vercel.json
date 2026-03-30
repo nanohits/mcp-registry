@@ -1,0 +1,14 @@
+{
+  "id": "vercel",
+  "name": "Vercel",
+  "description": "Deploy and manage Vercel projects, domains, and deployments from your AI assistant.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "mcp-server-vercel"],
+  "runtime": "node",
+  "required_env": ["VERCEL_TOKEN"],
+  "env": {},
+  "key_url": "https://vercel.com/account/tokens",
+  "tags": ["community", "cloud", "deployment", "devops"],
+  "schema_version": "1.0"
+}

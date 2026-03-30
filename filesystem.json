@@ -1,0 +1,13 @@
+{
+  "id": "filesystem",
+  "name": "Filesystem",
+  "description": "Read, write, and manage files and directories on the local filesystem.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "@modelcontextprotocol/server-filesystem", "/tmp"],
+  "runtime": "node",
+  "required_env": [],
+  "env": {},
+  "tags": ["filesystem", "files", "official"],
+  "schema_version": "1.0"
+}

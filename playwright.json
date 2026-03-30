@@ -1,0 +1,13 @@
+{
+  "id": "playwright",
+  "name": "Playwright",
+  "description": "Automate browsers with Playwright — navigate, click, fill forms, and extract web data.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "@playwright/mcp"],
+  "runtime": "node",
+  "required_env": [],
+  "env": {},
+  "tags": ["community", "browser", "automation", "testing"],
+  "schema_version": "1.0"
+}

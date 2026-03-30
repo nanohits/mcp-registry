@@ -1,0 +1,13 @@
+{
+  "id": "time",
+  "name": "Time",
+  "description": "Time and timezone utilities — get current time, convert timezones, and format dates.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "time-mcp"],
+  "runtime": "node",
+  "required_env": [],
+  "env": {},
+  "tags": ["official", "time", "utilities"],
+  "schema_version": "1.0"
+}

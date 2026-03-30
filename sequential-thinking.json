@@ -1,0 +1,13 @@
+{
+  "id": "sequential-thinking",
+  "name": "Sequential Thinking",
+  "description": "Enables structured problem-solving through dynamic, sequential thought sequences.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "@modelcontextprotocol/server-sequential-thinking"],
+  "runtime": "node",
+  "required_env": [],
+  "env": {},
+  "tags": ["official", "reasoning", "thinking"],
+  "schema_version": "1.0"
+}

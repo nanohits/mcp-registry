@@ -1,0 +1,13 @@
+{
+  "id": "pdf",
+  "name": "PDF",
+  "description": "Read, parse, and extract text and metadata from PDF files and documents.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "mcp-pdf"],
+  "runtime": "node",
+  "required_env": [],
+  "env": {},
+  "tags": ["community", "utilities", "documents"],
+  "schema_version": "1.0"
+}

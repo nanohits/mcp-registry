@@ -1,0 +1,13 @@
+{
+  "id": "sqlite",
+  "name": "SQLite",
+  "description": "Query, inspect, and manage SQLite databases — run SQL, explore schemas, and more.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "mcp-server-sqlite"],
+  "runtime": "node",
+  "required_env": [],
+  "env": {},
+  "tags": ["community", "database", "sql"],
+  "schema_version": "1.0"
+}

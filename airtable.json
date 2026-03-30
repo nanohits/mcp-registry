@@ -1,0 +1,14 @@
+{
+  "id": "airtable",
+  "name": "Airtable",
+  "description": "Read, create, update, and delete Airtable records and manage your database-spreadsheet.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "mcp-server-airtable"],
+  "runtime": "node",
+  "required_env": ["AIRTABLE_API_TOKEN"],
+  "env": {},
+  "key_url": "https://airtable.com/create/tokens",
+  "tags": ["community", "data", "spreadsheet"],
+  "schema_version": "1.0"
+}

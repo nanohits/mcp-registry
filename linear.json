@@ -1,0 +1,14 @@
+{
+  "id": "linear",
+  "name": "Linear",
+  "description": "Manage Linear issues, cycles, and projects — create, update, and track engineering work.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "mcp-server-linear"],
+  "runtime": "node",
+  "required_env": ["LINEAR_API_KEY"],
+  "env": {},
+  "key_url": "https://linear.app/settings/api",
+  "tags": ["community", "productivity", "project-management"],
+  "schema_version": "1.0"
+}

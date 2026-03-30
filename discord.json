@@ -1,0 +1,14 @@
+{
+  "id": "discord",
+  "name": "Discord",
+  "description": "Read messages, send replies, manage Discord servers, channels, and members.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "mcp-server-discord"],
+  "runtime": "node",
+  "required_env": ["DISCORD_BOT_TOKEN"],
+  "env": {},
+  "key_url": "https://discord.com/developers/applications",
+  "tags": ["community", "communication", "messaging"],
+  "schema_version": "1.0"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "mongodb",
+  "name": "MongoDB",
+  "description": "Query and manage MongoDB collections — find, insert, update, and aggregate documents.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "mongodb-mcp-server"],
+  "runtime": "node",
+  "required_env": ["MONGODB_URI"],
+  "env": {},
+  "key_url": "https://cloud.mongodb.com/v2#/account/publicApi",
+  "tags": ["community", "database", "nosql", "mongodb"],
+  "schema_version": "1.0"
+}

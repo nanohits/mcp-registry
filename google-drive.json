@@ -1,0 +1,14 @@
+{
+  "id": "google-drive",
+  "name": "Google Drive",
+  "description": "Browse, read, upload, and manage files and folders in Google Drive.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "gdrive-mcp"],
+  "runtime": "node",
+  "required_env": ["GOOGLE_DRIVE_API_KEY"],
+  "env": {},
+  "key_url": "https://console.cloud.google.com/apis/credentials",
+  "tags": ["community", "storage", "productivity"],
+  "schema_version": "1.0"
+}

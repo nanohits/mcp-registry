@@ -1,0 +1,13 @@
+{
+  "id": "postgresql",
+  "name": "PostgreSQL",
+  "description": "Connect to PostgreSQL databases — run queries, inspect schemas, and manage data.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "mcp-server-postgresql"],
+  "runtime": "node",
+  "required_env": ["DATABASE_URL"],
+  "env": {},
+  "tags": ["community", "database", "sql", "postgres"],
+  "schema_version": "1.0"
+}

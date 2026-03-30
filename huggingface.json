@@ -1,0 +1,14 @@
+{
+  "id": "huggingface",
+  "name": "HuggingFace",
+  "description": "Browse and use HuggingFace Hub models, datasets, and spaces via the Inference API.",
+  "transport": "stdio",
+  "command": "uvx",
+  "args": ["mcp-server-huggingface"],
+  "runtime": "python",
+  "required_env": ["HUGGINGFACE_API_TOKEN"],
+  "env": {},
+  "key_url": "https://huggingface.co/settings/tokens",
+  "tags": ["community", "ai", "ml", "models"],
+  "schema_version": "1.0"
+}

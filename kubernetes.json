@@ -1,0 +1,13 @@
+{
+  "id": "kubernetes",
+  "name": "Kubernetes",
+  "description": "Manage Kubernetes clusters — list pods, apply manifests, scale deployments, and inspect resources.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "mcp-server-kubernetes"],
+  "runtime": "node",
+  "required_env": [],
+  "env": {},
+  "tags": ["community", "cloud", "kubernetes", "devops"],
+  "schema_version": "1.0"
+}

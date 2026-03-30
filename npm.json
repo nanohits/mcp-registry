@@ -1,0 +1,13 @@
+{
+  "id": "npm",
+  "name": "NPM",
+  "description": "Search and inspect NPM packages — lookup versions, dependencies, and package metadata.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "npm-mcp"],
+  "runtime": "node",
+  "required_env": [],
+  "env": {},
+  "tags": ["community", "development", "packages"],
+  "schema_version": "1.0"
+}

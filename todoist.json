@@ -1,0 +1,14 @@
+{
+  "id": "todoist",
+  "name": "Todoist",
+  "description": "Create and manage Todoist tasks, projects, and labels to organize your to-do list.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "todoist-mcp"],
+  "runtime": "node",
+  "required_env": ["TODOIST_API_TOKEN"],
+  "env": {},
+  "key_url": "https://app.todoist.com/app/settings/integrations/developer",
+  "tags": ["community", "productivity", "tasks"],
+  "schema_version": "1.0"
+}

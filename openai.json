@@ -1,0 +1,14 @@
+{
+  "id": "openai",
+  "name": "OpenAI",
+  "description": "Access OpenAI APIs — completions, embeddings, image generation, and fine-tuning.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "mcp-server-openai"],
+  "runtime": "node",
+  "required_env": ["OPENAI_API_KEY"],
+  "env": {},
+  "key_url": "https://platform.openai.com/api-keys",
+  "tags": ["community", "ai", "ml"],
+  "schema_version": "1.0"
+}

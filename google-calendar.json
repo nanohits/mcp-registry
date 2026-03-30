@@ -1,0 +1,14 @@
+{
+  "id": "google-calendar",
+  "name": "Google Calendar",
+  "description": "Manage Google Calendar events — create, update, list, and delete events and meetings.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": ["-y", "mcp-server-google-calendar"],
+  "runtime": "node",
+  "required_env": ["GOOGLE_CALENDAR_API_KEY"],
+  "env": {},
+  "key_url": "https://console.cloud.google.com/apis/credentials",
+  "tags": ["community", "productivity", "calendar"],
+  "schema_version": "1.0"
+}
