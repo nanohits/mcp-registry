@@ -1,0 +1,36 @@
+{
+    "id": "skill-audit",
+    "name": "Skill Audit",
+    "description": "MCP security scanner for MCP servers. Scans code and configurations for 68 attack patterns including command injection, SSRF, path traversal, SQL injection, unsafe deserialization, and authentication bypass.",
+    "transport": "stdio",
+    "command": "node",
+    "args": [
+        "index.js"
+    ],
+    "runtime": "node",
+    "required_env": [],
+    "env": {},
+    "tags": [
+        "community",
+        "security",
+        "audit",
+        "vulnerability",
+        "mcp",
+        "static-analysis"
+    ],
+    "source_url": "https://github.com/eltociear/my-molt-agent/tree/main/mcp_servers/skill-audit",
+    "tools": [
+        {
+            "name": "audit",
+            "description": "Scan MCP server code or config text for security vulnerabilities"
+        },
+        {
+            "name": "audit_file",
+            "description": "Audit a single file for security issues"
+        },
+        {
+            "name": "audit_directory",
+            "description": "Recursive directory security scan"
+        }
+    ]
+}
