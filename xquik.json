@@ -1,0 +1,20 @@
+{
+  "id": "xquik",
+  "name": "Xquik",
+  "description": "Use X data, posting, media, monitoring, and automation tools through Xquik.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": [
+    "-y",
+    "mcp-remote@0.1.38",
+    "https://xquik.com/mcp",
+    "--header",
+    "Authorization: Bearer ${XQUIK_API_KEY}"
+  ],
+  "runtime": "node",
+  "required_env": ["XQUIK_API_KEY"],
+  "env": {},
+  "key_url": "https://dashboard.xquik.com/account/api-keys",
+  "tags": ["community", "automation", "web", "monitoring"],
+  "schema_version": "1.0"
+}
