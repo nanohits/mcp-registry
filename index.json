@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-03-30T00:00:00Z",
+  "updated_at": "2026-06-13T00:00:00Z",
   "servers": [
     {
       "id": "airtable",
@@ -496,6 +496,18 @@
         "community",
         "weather",
         "utilities"
+      ],
+      "runtime": "node"
+    },
+    {
+      "id": "xquik",
+      "name": "Xquik",
+      "description": "Use X data, posting, media, monitoring, and automation tools through Xquik.",
+      "tags": [
+        "community",
+        "automation",
+        "web",
+        "monitoring"
       ],
       "runtime": "node"
     }
